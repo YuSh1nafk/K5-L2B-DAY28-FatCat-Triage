@@ -6,9 +6,9 @@
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | **A** · Trưởng đánh giá + Trưởng báo cáo | T2–T3: `metrics_repro.md`, `slices.md` · T4: episode 1–13 · T6: `group_report.md`, `decision.md`, `present.pdf`, recall có trọng số · trình bày chính |
-| | | **B** · Trưởng phân loại | T2: liệt kê episode seq 01–05 · T4: episode 14–26, hợp nhất `triage.json`, `sample40.json` · T5: kiểm ID và LiDAR từng dòng sửa · T6: bảng nguyên nhân, 3 phát hiện |
-| | | **C** · Trưởng sửa nhãn + Điều phối | T1: `TEAM.md`, mã nhóm · T3: lát khoảng đứt dữ liệu · T4: episode 27–40, gom track LBL · T5: `fixes.csv`, tag `fixes-d28` · T6: căn cứ sửa nhãn, tag `nop-d28` · giữ giờ và bảo mật cả buổi |
+| Hoàng Duy Vương | | **A** · Trưởng đánh giá + Trưởng báo cáo | T2–T3: `metrics_repro.md`, `slices.md` · T4: episode 1–13 · T6: `group_report.md`, `decision.md`, `present.pdf`, recall có trọng số · trình bày chính |
+| Nguyen The Tung | | **B** · Trưởng phân loại | T2: liệt kê episode seq 01–05 · T4: episode 14–26, hợp nhất `triage.json`, `sample40.json` · T5: kiểm ID và LiDAR từng dòng sửa · T6: bảng nguyên nhân, 3 phát hiện |
+| Nguyen Huy Thien Hoa | | **C** · Trưởng sửa nhãn + Điều phối | T1: `TEAM.md`, mã nhóm · T3: lát khoảng đứt dữ liệu · T4: episode 27–40, gom track LBL · T5: `fixes.csv`, tag `fixes-d28` · T6: căn cứ sửa nhãn, tag `nop-d28` · giữ giờ và bảo mật cả buổi |
 
 Phản biện chéo ở T4 (mỗi người 5 episode): A xem của B, B xem của C, C xem của A.
 

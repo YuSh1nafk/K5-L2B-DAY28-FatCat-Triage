@@ -1,6 +1,6 @@
 # Phân công và workflow · Day 28 · Nhóm FatCat (3 người)
 
-Tệp này chia việc cho ba thành viên A, B, C trong [TEAM.md](TEAM.md) theo từng phút của buổi 180′, kèm luồng bàn giao tệp và quy trình Git. Ai giữ tệp nào thì chỉ người đó commit tệp đó, để không xung đột.
+Tệp này chia việc cho ba thành viên A (Hoàng Duy Vương), B (Nguyen The Tung), C (Nguyen Huy Thien Hoa) trong [TEAM.md](TEAM.md) theo từng phút của buổi 180′, kèm luồng bàn giao tệp và quy trình Git. Ai giữ tệp nào thì chỉ người đó commit tệp đó, để không xung đột.
 
 ## 1. Ai làm gì
 
