@@ -47,6 +47,7 @@ Các ảnh minh họa dùng PandaSet. Gói VinFast chỉ dùng trong buổi lab 
 | Đo lại chỉ số | `python -m evalkit --help` | `metrics_repro.md`, `slices.md` |
 | Theo dõi mốc giờ | [CHECKPOINTS.md](CHECKPOINTS.md) | Tệp trong `ket-qua/` đúng mốc |
 | Chia vai trong nhóm | [TEAM.md](TEAM.md) | `TEAM.md` |
+| Xem ai làm gì từng phút | [WORKFLOW.md](WORKFLOW.md) | Luồng bàn giao, quy trình Git |
 | Biết cách chấm | [RUBRIC.md](RUBRIC.md) | — |
 | Giữ đúng quy định dữ liệu | [RULES.md](RULES.md) | Không commit dữ liệu |
 | Tạo repo và nộp bài | [Bước 0 và quy định nộp](SUBMISSION.md#bước-0--tạo-repo-nhóm) | Tag `fixes-d28`, `nop-d28` |
