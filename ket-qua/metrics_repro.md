@@ -1,6 +1,6 @@
 # Tái lập số liệu — Nhóm FatCat
 
-Lệnh đã chạy (dán nguyên văn):
+Lệnh đã chạy:
 
 ```
 python -m evalkit --metrics all --v1

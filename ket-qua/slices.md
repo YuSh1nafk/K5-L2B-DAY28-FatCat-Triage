@@ -109,4 +109,3 @@ Nhận xét:
 
 ---
 
-Ghi chú: số liệu trên do trợ lý AI (Claude) tính trên máy của nhóm bằng `evalkit`. Chỉ số tổng hợp a/b được đọc ra, không có dữ liệu từng hộp nào rời khỏi máy. Cách kiểm lại: ô “Tất cả” khớp với `python -m evalkit --metrics all`, và tổng các lát class, khoảng cách, số điểm đều cộng đúng 6816 hộp nhãn.
